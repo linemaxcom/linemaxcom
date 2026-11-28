@@ -1,24 +1,28 @@
+# LINE Max · LINE 协议 / 独立 API / 网页版
+
+**LINE Protocol · Standalone API · Web Client · Self-hosted**
+
+提供 LINE 协议接入、独立 REST API 和配套网页工作区，面向消息同步、CRM、客服系统与内部业务集成。支持 Linux 服务器、Docker 与本地环境部署方案。
+
+Self-hosted LINE protocol API and web client. Deployment assistance, business integrations and customization.
+
+[![官网：line-max.com](https://img.shields.io/badge/Website-line--max.com-06C755?style=for-the-badge)](https://line-max.com)
+[![Telegram 咨询：@linemaxone](https://img.shields.io/badge/Telegram-%40linemaxone-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/linemaxone)
+
+**[产品与功能](https://github.com/linemaxcom/line-max)** · **[部署方式](https://line-max.com/deployment/)** · **[邮件咨询](mailto:linemaxone@proton.me)**
+
 <p align="center">
-  <a href="https://line-max.com"><img src="https://raw.githubusercontent.com/linemaxcom/line-max/main/cover.jpg" alt="LINE Max — Web workspace and standalone API" width="1000"></a>
+  <a href="https://github.com/linemaxcom/line-max"><img src="https://raw.githubusercontent.com/linemaxcom/line-max/main/cover.jpg" alt="LINE Max：LINE 协议 API、独立 API 与网页版本" width="900"></a>
 </p>
 
-# LINE Max
+| 选择 | 内容 |
+| --- | --- |
+| **独立 API** | 将 LINE 能力接入自己的前端、CRM 或客服系统 |
+| **网页版 + API** | 配套聊天工作区与 API，一起部署使用 |
+| **部署与定制** | Linux / Docker / 本地环境评估，系统集成、界面与桌面封装定制 |
 
-**LINE 网页工作区与独立 API。**
+正式交付可独立部署、永久使用已交付版本。后续兼容性更新与维护范围另行确认，已购客户可咨询升级优惠。
 
-提供面向自有环境部署的 LINE 工作界面与 API 交付，支持业务系统接入、部署协助和按需定制。
+**购买与定制：[Telegram @linemaxone](https://t.me/linemaxone)** · **[linemaxone@proton.me](mailto:linemaxone@proton.me)**
 
-Self-hosted LINE workspace and standalone API. Deployment assistance, integrations and customization.
-
-**[官网](https://line-max.com)** · **[产品介绍](https://github.com/linemaxcom/line-max)** · **[Telegram](https://t.me/linemaxone)** · **[邮件联系](mailto:linemaxone@proton.me)**
-
-### 交付与服务
-
-- **网页 + API / 独立 API**：按你的使用方式选择。
-- **Docker、服务器与本地部署**：沟通环境后确认方案。
-- **集成与定制**：衔接已有系统与业务流程。
-- **维护与升级**：已购客户可咨询后续版本升级优惠。
-
-欢迎通过 Telegram **[@linemaxone](https://t.me/linemaxone)** 或邮箱 **[linemaxone@proton.me](mailto:linemaxone@proton.me)** 联系，说明需要的交付方式与部署环境。
-
-<sub>LINE Max 是独立产品，非 LINE 官方服务。具体交付内容与兼容范围以双方确认结果为准。</sub>
+<sub>LINE Max 为独立、非官方商业产品，与 LINE / LY Corporation 无隶属或背书关系。实际功能、部署条件及兼容范围在交付前确认；在线体验开放状态以官网为准。</sub>
